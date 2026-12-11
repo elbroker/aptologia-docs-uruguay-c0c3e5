@@ -1,0 +1,15 @@
+# Venta en Malvín Norte, Montevideo (Uruguay) por número de habitaciones: de US$ 92.000 (2 habitaciones) a US$ 110.000 (3 habitaciones) (diciembre de 2026)
+
+Precio mediano de venta en Malvín Norte, Montevideo (Uruguay) según el número de habitaciones, con 67 avisos únicos de diciembre de 2026. Pasar de 2 habitaciones a 3 habitaciones multiplica el precio mediano por 1,2. Datos agregados en CSV y JSON (CC BY 4.0).
+
+## Cifras clave
+
+- 2 habitaciones: US$ 92.000 (n = 30).
+- 3 habitaciones: US$ 110.000 (n = 37).
+- De 2 habitaciones a 3 habitaciones el precio mediano se multiplica por 1,2.
+
+**Muestra:** 67 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/precio-por-habitaciones-venta-malvin-norte-montevideo-uruguay](https://www.aptologia.com/estudios/precio-por-habitaciones-venta-malvin-norte-montevideo-uruguay)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
