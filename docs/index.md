@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1658 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1659 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1483,6 +1483,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Punta del Este (Uruguay) vs Ubatuba (Brasil): Punta del Este (Uruguay) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-ubatuba-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-ubatuba-br>
 - [Venta en Punta del Este (Uruguay) vs Vila Nova de Cerveira (Portugal): Punta del Este (Uruguay) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-vila-nova-de-cerveira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-vila-nova-de-cerveira-pt>
 - [Venta en Punta del Este (Uruguay) vs Villa Allende (Argentina): Punta del Este (Uruguay) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-villa-allende-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-villa-allende-ar>
+- [Venta en Punta del Este (Uruguay) vs Villa Carlos Paz (Argentina): Punta del Este (Uruguay) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-villa-carlos-paz-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-villa-carlos-paz-ar>
 - [Venta en Punta del Este (Uruguay) vs Zapallar (Chile): Zapallar (Chile) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-zapallar-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-zapallar-cl>
 - [Venta en Punta del Este (Uruguay): Balneario Buenos Aires es el barrio más barato (US$ 235.000) y Golf el más caro (US$ 1.600.000) (diciembre de 2026)](barrios-mas-baratos-y-caros-venta-punta-del-este-uruguay.md) — estudio: <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-punta-del-este-uruguay>
 - [Venta en Punta del Este (Uruguay): con ascensor el m² cuesta 1,9 % más (diciembre de 2026)](prima-ascensor-venta-punta-del-este-uruguay.md) — estudio: <https://www.aptologia.com/estudios/prima-ascensor-venta-punta-del-este-uruguay>
