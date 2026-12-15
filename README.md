@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1659 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1660 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1266,6 +1266,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Maldonado (Uruguay) vs Varginha (Brasil): Maldonado (Uruguay) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-varginha-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-varginha-br>
 - [Venta en Maldonado (Uruguay) vs Vieira do Minho (Portugal): Vieira do Minho (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-vieira-do-minho-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-vieira-do-minho-pt>
 - [Venta en Maldonado (Uruguay) vs Vila Nova de Famalicão (Portugal): Vila Nova de Famalicão (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-vila-nova-de-famalicao-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-vila-nova-de-famalicao-pt>
+- [Venta en Maldonado (Uruguay) vs Vila do Conde (Portugal): Vila do Conde (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-vila-do-conde-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-vila-do-conde-pt>
 - [Venta en Maldonado (Uruguay) vs Zapallar (Chile): Zapallar (Chile) es 5,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-zapallar-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-zapallar-cl>
 - [Venta en Maldonado (Uruguay) vs Óbidos (Portugal): Óbidos (Portugal) es 4,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-obidos-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-obidos-pt>
 - [Venta en Maldonado (Uruguay): con balcón el m² cuesta 0,0 % más (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/prima-balcon-venta-maldonado-uruguay) — estudio: <https://www.aptologia.com/estudios/prima-balcon-venta-maldonado-uruguay>
