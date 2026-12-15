@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1684 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1685 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1345,6 +1345,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Montevideo (Uruguay) vs Vila Verde (Portugal): Vila Verde (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-vila-verde-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-vila-verde-pt>
 - [Venta en Montevideo (Uruguay) vs Villa Carlos Paz (Argentina): Montevideo (Uruguay) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-villa-carlos-paz-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-villa-carlos-paz-ar>
 - [Venta en Montevideo (Uruguay) vs Villa Robles (Argentina): Villa Robles (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-villa-robles-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-villa-robles-ar>
+- [Venta en Montevideo (Uruguay) vs Villa la Angostura (Argentina): Villa la Angostura (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-villa-la-angostura-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-villa-la-angostura-ar>
 - [Venta en Montevideo (Uruguay): Jardines del Hipódromo es el barrio más barato (US$ 84.900) y San Nicolás el más caro (US$ 870.000) (diciembre de 2026)](barrios-mas-baratos-y-caros-venta-montevideo-uruguay.md) — estudio: <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-montevideo-uruguay>
 - [Venta en Montevideo (Uruguay): con ascensor el m² cuesta 0,0 % más (diciembre de 2026)](prima-ascensor-venta-montevideo-uruguay.md) — estudio: <https://www.aptologia.com/estudios/prima-ascensor-venta-montevideo-uruguay>
 - [Venta en Montevideo (Uruguay): con balcón el m² cuesta 1,9 % más (diciembre de 2026)](prima-balcon-venta-montevideo-uruguay.md) — estudio: <https://www.aptologia.com/estudios/prima-balcon-venta-montevideo-uruguay>
