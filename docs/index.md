@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1769 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1770 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1356,6 +1356,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Montevideo (Uruguay) vs Passo Fundo (Brasil): Montevideo (Uruguay) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-passo-fundo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-passo-fundo-br>
 - [Venta en Montevideo (Uruguay) vs Peniche (Portugal): Peniche (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-peniche-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-peniche-pt>
 - [Venta en Montevideo (Uruguay) vs Pergamino (Argentina): Montevideo (Uruguay) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-pergamino-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-pergamino-ar>
+- [Venta en Montevideo (Uruguay) vs Perpignan (Francia): Montevideo (Uruguay) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-perpignan-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-perpignan-fr>
 - [Venta en Montevideo (Uruguay) vs Phoenix (Estados Unidos): Phoenix (Estados Unidos) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-phoenix-us.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-phoenix-us>
 - [Venta en Montevideo (Uruguay) vs Pinamar (Argentina): Pinamar (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-pinamar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-pinamar-ar>
 - [Venta en Montevideo (Uruguay) vs Pombal (Portugal): Pombal (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-pombal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-pombal-pt>
