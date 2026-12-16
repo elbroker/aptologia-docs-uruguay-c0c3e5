@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1764 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1765 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1276,6 +1276,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Maldonado (Uruguay) vs Quilpué (Chile): Maldonado (Uruguay) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-quilpue-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-quilpue-cl>
 - [Venta en Maldonado (Uruguay) vs Reims (Francia): Reims (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-reims-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-reims-fr>
 - [Venta en Maldonado (Uruguay) vs Riacho Fundo (Brasil): Maldonado (Uruguay) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-riacho-fundo-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-riacho-fundo-br>
+- [Venta en Maldonado (Uruguay) vs Rio Grande (Brasil): Maldonado (Uruguay) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-rio-grande-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-rio-grande-br>
 - [Venta en Maldonado (Uruguay) vs Rosario (Argentina): Maldonado (Uruguay) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-rosario-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-rosario-ar>
 - [Venta en Maldonado (Uruguay) vs Saanich (Canadá): Saanich (Canadá) es 4,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-saanich-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-saanich-ca>
 - [Venta en Maldonado (Uruguay) vs Saint-Denis (Francia): Saint-Denis (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-uruguay-c0c3e5.readthedocs.io/es/latest/comparar-venta-maldonado-uy-vs-saint-denis-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maldonado-uy-vs-saint-denis-fr>
