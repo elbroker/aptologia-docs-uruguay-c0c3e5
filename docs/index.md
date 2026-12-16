@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1755 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1756 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1376,6 +1376,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Montevideo (Uruguay) vs San Pedro Garza García (México): San Pedro Garza García (México) es 7,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-san-pedro-garza-garcia-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-san-pedro-garza-garcia-mx>
 - [Venta en Montevideo (Uruguay) vs Santa Clara del Mar (Argentina): Montevideo (Uruguay) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-santa-clara-del-mar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-santa-clara-del-mar-ar>
 - [Venta en Montevideo (Uruguay) vs Santa Cruz (Portugal): Santa Cruz (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-santa-cruz-de-la-sierra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-santa-cruz-de-la-sierra-pt>
+- [Venta en Montevideo (Uruguay) vs Santa Cruz de la Sierra (Bolivia): Montevideo (Uruguay) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-santa-cruz-de-la-sierra-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-santa-cruz-de-la-sierra-bo>
 - [Venta en Montevideo (Uruguay) vs Santa Fe (Argentina): Montevideo (Uruguay) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-santa-fe-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-santa-fe-ar>
 - [Venta en Montevideo (Uruguay) vs Santa María (Argentina): Montevideo (Uruguay) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-santa-maria-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-santa-maria-ar>
 - [Venta en Montevideo (Uruguay) vs Santa Rosa (Brasil): Montevideo (Uruguay) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-santa-rosa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-santa-rosa-br>
