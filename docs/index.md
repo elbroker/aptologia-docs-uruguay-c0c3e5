@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1736 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1737 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1555,6 +1555,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Punta del Este (Uruguay) vs Tomar (Portugal): Punta del Este (Uruguay) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-tomar-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-tomar-pt>
 - [Venta en Punta del Este (Uruguay) vs Tondela (Portugal): Punta del Este (Uruguay) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-tondela-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-tondela-pt>
 - [Venta en Punta del Este (Uruguay) vs Ubatuba (Brasil): Punta del Este (Uruguay) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-ubatuba-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-ubatuba-br>
+- [Venta en Punta del Este (Uruguay) vs Valladolid (España): Punta del Este (Uruguay) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-valladolid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-valladolid-es>
 - [Venta en Punta del Este (Uruguay) vs Valparaíso (Chile): Punta del Este (Uruguay) es 3,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-valparaiso-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-valparaiso-cl>
 - [Venta en Punta del Este (Uruguay) vs Versailles (Francia): Versailles (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-versailles-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-versailles-fr>
 - [Venta en Punta del Este (Uruguay) vs Vila Nova de Cerveira (Portugal): Punta del Este (Uruguay) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-punta-del-este-uy-vs-vila-nova-de-cerveira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-vila-nova-de-cerveira-pt>
