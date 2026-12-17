@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay — Aptología (1786 estudios)
+# Estudios de vivienda: Uruguay — Aptología (1787 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1356,6 +1356,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Montevideo (Uruguay) vs Nova Lima (Brasil): Nova Lima (Brasil) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-nova-lima-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-nova-lima-br>
 - [Venta en Montevideo (Uruguay) vs Novo Hamburgo (Brasil): Montevideo (Uruguay) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-novo-hamburgo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-novo-hamburgo-br>
 - [Venta en Montevideo (Uruguay) vs Nueva York (Estados Unidos): Nueva York (Estados Unidos) es 5,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-nueva-york-us.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-nueva-york-us>
+- [Venta en Montevideo (Uruguay) vs Oliveira de Azeméis (Portugal): Oliveira de Azeméis (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-oliveira-de-azemeis-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-oliveira-de-azemeis-pt>
 - [Venta en Montevideo (Uruguay) vs Oliveira do Bairro (Portugal): Oliveira do Bairro (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-oliveira-do-bairro-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-oliveira-do-bairro-pt>
 - [Venta en Montevideo (Uruguay) vs Orléans (Francia): Orléans (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-orleans-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-orleans-fr>
 - [Venta en Montevideo (Uruguay) vs Oviedo (España): Oviedo (España) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-montevideo-uy-vs-oviedo-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-montevideo-uy-vs-oviedo-es>
